@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let username = prompt(`masukan username`)
+        if (username==="akbar"){
+            if(confirm(`apakah benar anda ${username}?`)==true){
+                alert(`halo akbar`)
+            }else{
+                alert(`usn salah`)
+            }
+            let pass=prompt(`masukan password dengan benar`)
+            if (pass==="12345"){
+                alert(`berhasil login`)
+            }else{
+                (`gagal login`)
+            }
+        }else{
+            alert(`gagal login`)
+        }
+    </script>
+</body>
+</html>
